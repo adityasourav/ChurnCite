@@ -228,12 +228,6 @@ The dashboard enables stakeholders to:
 <img src="./images/Internet_service_analysis.png" width="900">
 </p>
 
-## Customer Tenure Analysis
-
-<p align="center">
-<img src="./images/Tenure_analysis.png" width="900">
-</p>
-
 ## Payment Method Analysis
 
 <p align="center">
