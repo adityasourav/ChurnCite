@@ -258,7 +258,7 @@ The integration of Streamlit, Scikit-Learn, Ollama, and Power BI provides predic
 # Workflow Diagram
 
 <p align="center">
-<img src="./images/workflow.png" width="900">
+<img src="./images/churn_workflow.png" width="900">
 </p>
 
 ---
